@@ -1,53 +1,63 @@
 <!--
 Sync Impact Report:
-- Version change: 0.0.0 -> 1.0.0
-- Added sections:
-  - Principle I: Technology Stack
-  - Principle II: Scope Constraint
+- Version change: 1.1.1 -> 1.1.2
+- Added sections: None
 - Modified principles:
-  - Principle III: Test-First (NON-NEGOTIABLE)
-  - Principle IV: Integration Testing
-  - Principle V: Simplicity
-  - Principle VI: Observability
+  - Principle I: Technology Stack (Conciseness)
+  - Principle II: Scope Constraint (Conciseness)
+  - Principle III: Test-First (Refined wording)
+  - Principle IV: Integration Testing (Conciseness)
+  - Principle V: Simplicity (Conciseness)
+  - Principle VI: Observability (Conciseness)
+  - Principle VII: Specification First (Conciseness)
+  - Additional Constraints (Conciseness)
+  - Development Workflow (Conciseness)
+  - Governance (Conciseness)
 - Removed sections: None
 - Templates requiring updates:
   - ✅ .specify/templates/plan-template.md
-  - - .specify/templates/spec-template.md
-  - - .specify/templates/tasks-template.md
-- Follow-up TODOs:
-  - TODO(PROJECT_NAME): Define the project name.
-  - TODO(SECTION_2_CONTENT): Define additional constraints.
-  - TODO(SECTION_3_CONTENT): Define the development workflow.
+  - ⚠ .specify/templates/spec-template.md (Needs review for "Specification First" alignment)
+  - ✅ .specify/templates/tasks-template.md
+  - ✅ .specify/templates/commands/sp.constitution.md
+  - ✅ .specify/templates/commands/sp.plan.md
+  - ✅ .specify/templates/commands/sp.tasks.md
+  - ✅ .specify/templates/commands/sp.implement.md
+  - ⚠ GEMINI.md (Needs review for new principle)
+  - ✅ quickstart.md
+- Follow-up TODOs: None.
 -->
-# [PROJECT_NAME] Constitution
+# Todo CLI App (Phase I) Constitution
 
 ## Core Principles
 
 ### I. Technology Stack
-The project will use Python 3.13 for all development.
+Development MUST use Python 3.13.
 
 ### II. Scope Constraint
-No features beyond Phase I, as defined in the project specification, will be implemented in the initial release.
+Implementation MUST NOT exceed Phase I features of the Todo CLI App, as defined by its product specification.
 
 ### III. Test-First (NON-NEGOTIABLE)
-TDD is mandatory: Tests are written, reviewed, and approved by the user before implementation begins. The Red-Green-Refactor cycle is strictly enforced.
+TDD is mandatory. Tests MUST be written, reviewed, and approved PRIOR to implementation. The Red-Green-Refactor cycle MUST be strictly enforced.
 
 ### IV. Integration Testing
-Integration tests are required for new library contracts, contract changes, inter-service communication, and shared schemas.
+Integration tests are REQUIRED for all new/changed library contracts, inter-service communication, and shared schemas.
 
 ### V. Simplicity
-The project will adhere to YAGNI (You Ain't Gonna Need It) principles. Start simple and avoid premature optimization.
+Adherence to YAGNI principles is MANDATORY. Solutions MUST be simple, avoiding premature optimization.
 
 ### VI. Observability
-Structured logging is required for all components to ensure debuggability.
+Structured logging is REQUIRED for all components to ensure debuggability.
+
+### VII. Specification First
+All features and architectural decisions MUST be formally documented in a specification (e.g., `spec.md`, `plan.md`) and APPROVED by stakeholders BEFORE any implementation. This documentation serves as the single source of truth.
 
 ## Additional Constraints
-[SECTION_2_CONTENT]
+None currently defined.
 
 ## Development Workflow
-[SECTION_3_CONTENT]
+Development MUST follow a spec-driven approach, utilizing `sp.plan`, `sp.tasks`, and `sp.implement` commands.
 
 ## Governance
-This Constitution supersedes all other practices. Amendments require documentation, approval, and a migration plan. All PRs and reviews must verify compliance.
+This Constitution is the supreme authority. Amendments REQUIRE documented approval and a migration plan. All PRs and reviews MUST verify compliance.
 
-**Version**: 1.0.0 | **Ratified**: 2026-01-02 | **Last Amended**: 2026-01-02
+**Version**: 1.1.2 | **Ratified**: 2026-01-02 | **Last Amended**: 2026-01-03
