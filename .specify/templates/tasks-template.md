@@ -1,3 +1,8 @@
+IMPORTANT:
+No function calls are allowed.
+Plain text response only.
+
+
 ---
 
 description: "Task list template for feature implementation"

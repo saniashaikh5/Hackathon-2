@@ -1,3 +1,8 @@
+IMPORTANT:
+Do NOT call any tools or functions.
+Respond only in plain text.
+
+
 # [PROJECT NAME] Development Guidelines
 
 Auto-generated from all feature plans. Last updated: [DATE]
